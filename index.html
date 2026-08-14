@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Glass</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="background">
+        <div class="sun"></div>
+        <div class="moon"></div>
+
+        <div class="stars"></div>
+
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+
+        <div class="light light-1"></div>
+        <div class="light light-2"></div>
+    </div>
+
+    <main class="app">
+
+        <header class="top-bar">
+            <div class="brand">
+                <span class="brand-icon">☁</span>
+                <span>Weather Glass</span>
+            </div>
+
+            <button class="location-button">
+                <span>⌖</span>
+                <span>Mi ubicación</span>
+            </button>
+        </header>
+
+
+        <section class="weather-main glass">
+
+            <div class="location">
+                <span class="location-icon">⌖</span>
+                <div>
+                    <h1 id="city">Armenia</h1>
+                    <p id="date">Viernes, 14 de agosto</p>
+                </div>
+            </div>
+
+            <div class="current-weather">
+
+                <div class="weather-icon" id="weatherIcon">
+                    ☀️
+                </div>
+
+                <div class="temperature">
+                    <span id="temperature">24</span>
+                    <span class="degree">°</span>
+                </div>
+
+                <div class="condition" id="condition">
+                    Parcialmente nublado
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="stats">
+
+            <div class="stat glass">
+                <span class="stat-icon">💧</span>
+                <span class="stat-title">Humedad</span>
+                <strong id="humidity">72%</strong>
+            </div>
+
+            <div class="stat glass">
+                <span class="stat-icon">💨</span>
+                <span class="stat-title">Viento</span>
+                <strong id="wind">12 km/h</strong>
+            </div>
+
+            <div class="stat glass">
+                <span class="stat-icon">🌡️</span>
+                <span class="stat-title">Sensación</span>
+                <strong id="feels">25°</strong>
+            </div>
+
+            <div class="stat glass">
+                <span class="stat-icon">👁️</span>
+                <span class="stat-title">Visibilidad</span>
+                <strong id="visibility">10 km</strong>
+            </div>
+
+        </section>
+
+
+        <section class="forecast glass">
+
+            <div class="section-title">
+                <span>Pronóstico</span>
+                <span>Próximas horas</span>
+            </div>
+
+            <div class="forecast-list">
+
+                <div class="forecast-item">
+                    <span>12 PM</span>
+                    <span>☀️</span>
+                    <strong>24°</strong>
+                </div>
+
+                <div class="forecast-item">
+                    <span>2 PM</span>
+                    <span>🌤️</span>
+                    <strong>25°</strong>
+                </div>
+
+                <div class="forecast-item">
+                    <span>4 PM</span>
+                    <span>☁️</span>
+                    <strong>23°</strong>
+                </div>
+
+                <div class="forecast-item">
+                    <span>6 PM</span>
+                    <span>🌇</span>
+                    <strong>21°</strong>
+                </div>
+
+                <div class="forecast-item">
+                    <span>8 PM</span>
+                    <span>🌙</span>
+                    <strong>20°</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
