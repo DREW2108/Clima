@@ -28,15 +28,26 @@
     <main class="app">
 
         <header class="top-bar">
+
             <div class="brand">
                 <span class="brand-icon">☁</span>
                 <span>Weather Glass</span>
             </div>
 
-            <button class="location-button">
-                <span>⌖</span>
-                <span>Mi ubicación</span>
-            </button>
+            <div class="top-actions">
+
+                <button class="location-button" id="locationButton">
+                    <span>⌖</span>
+                    <span>Mi ubicación</span>
+                </button>
+
+                <button class="add-city-button" id="addCityButton">
+                    <span>+</span>
+                    <span>Añadir ciudad</span>
+                </button>
+
+            </div>
+
         </header>
 
 
@@ -251,9 +262,51 @@
 
             </div>
 
+                </section>
+
+        <!-- MIS CIUDADES -->
+
+        <section class="saved-cities-section">
+
+            <div class="section-title">
+                <span>Mis ciudades</span>
+                <span>Guardadas</span>
+            </div>
+
+            <div class="saved-cities" id="savedCities"></div>
+
         </section>
 
     </main>
+
+    <div class="city-modal" id="cityModal">
+
+        <div class="city-modal-content glass">
+
+            <button class="close-modal" id="closeModal">
+                ×
+            </button>
+
+            <div class="modal-header">
+                <h2>Añadir ciudad</h2>
+                <p>Busca una ciudad para agregarla a tu lista.</p>
+            </div>
+
+            <div class="city-search">
+
+                <input type="text" id="cityInput" placeholder="Ej. Bogotá" autocomplete="off">
+
+                <button id="searchCityButton">
+                    Buscar
+                </button>
+
+            </div>
+
+            <div id="cityResult"></div>
+
+        </div>
+
+    </div>
 
     <script src="js/app.js"></script>
 
